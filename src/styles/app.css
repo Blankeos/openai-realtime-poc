@@ -1,0 +1,17 @@
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap");
+
+@import "tailwindcss";
+
+body {
+    font-family:
+        Instrument Serif,
+        serif;
+}
+
+@theme inline {
+    --font-instrumentserif: Instrument Serif, serif;
+}
+
+button {
+    cursor: pointer;
+}
